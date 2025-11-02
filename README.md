@@ -1,13 +1,13 @@
-🧩 Sales Insights Pipeline (ETL + Dashboard)
+# 🧩 Sales Insights Pipeline (ETL + Dashboard)
 
 Tech Stack: Python, Pandas, PostgreSQL, Metabase
 Focus Areas: ETL, Data Transformation, Business Reporting
 
-🎯 Project Overview
+## 🎯 Project Overview
 
 This project simulates a real-world Sales Analytics Pipeline that extracts, transforms, and loads sales data, and visualizes key KPIs using an interactive Metabase dashboard.
 
-⚙️ Workflow
+## ⚙️ Workflow
 
 Extract: Sales and customer data from CSVs (data/ folder)
 
@@ -25,14 +25,14 @@ Channel-wise Sales (Online vs Offline)
 
 Monthly Growth & Customer Metrics
 
-📈 Dashboard Preview
+## Dashboard Preview
 
 Here’s a snapshot of the Metabase dashboard:
 <img width="1480" height="711" alt="sales_dashboard_overview" src="https://github.com/user-attachments/assets/24043242-0e8a-4ed8-ab28-7fc24d0cc649" />
 
 (Dashboard visualizing KPIs built on PostgreSQL data using Metabase)
 
-🧰 Tools Used
+## 🧰 Tools Used
 Category	Tools
 Programming	Python (Pandas, SQLAlchemy)
 Database	PostgreSQL
@@ -40,7 +40,7 @@ Visualization	Metabase
 Data Storage	CSV (Raw Data)
 Version Control	Git, GitHub
 
-📂 Repository Structure
+## 📂 Repository Structure
 Sales_Insights_Pipeline/
 ├── src/                → ETL scripts (Extract, Transform, Load)
 ├── data/               → Raw CSV data files
@@ -48,7 +48,7 @@ Sales_Insights_Pipeline/
 ├── requirements.txt    → Dependencies
 └── README.md           → Project documentation
 
-🧠 Learning Highlights
+## 🧠 Learning Highlights
 
 Built a modular ETL pipeline from scratch
 
@@ -58,7 +58,7 @@ Connected PostgreSQL to a BI tool (Metabase)
 
 Created visually appealing and interactive KPI dashboards
 
-🚀 How to Run This Project
+## 🚀 How to Run This Project
 
 #Clone the repo
 
@@ -66,7 +66,7 @@ git clone https://github.com/<your-username>/Sales_Insights_Pipeline.git
 cd Sales_Insights_Pipeline
 
 
-#Install dependencies
+## Install dependencies
 
 pip install -r requirements.txt
 
